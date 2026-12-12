@@ -2,7 +2,7 @@
   "name": "vuepress-plugin-iconify",
   "type": "module",
   "version": "0.9.1",
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.27.0",
   "description": "Using icons more easier in VuePress",
   "keywords": [
     "icon",
@@ -59,22 +59,22 @@
     "vuepress": "^2.0.0-rc.30"
   },
   "dependencies": {
-    "@iconify/utils": "^3.1.7",
-    "@iconify/vue": "^5.0.5",
-    "vue": "^3.5.46"
+    "@iconify/utils": "^3.1.8",
+    "@iconify/vue": "^5.0.6",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@ntnyq/eslint-config": "^7.0.0-beta.31",
-    "@types/node": "^26.6.6",
+    "@ntnyq/eslint-config": "^7.0.0-beta.32",
+    "@types/node": "^26.6.11",
     "bumpp": "^12.3.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.79.0",
-    "tsdown": "^0.23.7",
+    "oxfmt": "^0.81.0",
+    "tsdown": "^0.23.8",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "vuepress": "catalog:"
   },
   "nano-staged": {
